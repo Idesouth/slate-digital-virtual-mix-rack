@@ -124,3 +124,4 @@ VMR processes in the format the DAW provides, so insert it on a stereo track or 
 Slate Digital Virtual Mix Rack, VMR, and the module names referenced here are trademarks of Slate Digital. Windows is a trademark of Microsoft. Module availability and installer behavior depend on your license and plugin version.
 
 <!-- m:987b945a93 -->
+
